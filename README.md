@@ -59,6 +59,7 @@ leetcode-problem-solving
 | [0724-find-pivot-index](https://github.com/samayine/Leetcode/tree/master/0724-find-pivot-index) |
 | [0766-toeplitz-matrix](https://github.com/samayine/Leetcode/tree/master/0766-toeplitz-matrix) |
 | [0817-linked-list-components](https://github.com/samayine/Leetcode/tree/master/0817-linked-list-components) |
+| [0835-image-overlap](https://github.com/samayine/Leetcode/tree/master/0835-image-overlap) |
 | [0848-shifting-letters](https://github.com/samayine/Leetcode/tree/master/0848-shifting-letters) |
 | [0867-transpose-matrix](https://github.com/samayine/Leetcode/tree/master/0867-transpose-matrix) |
 | [0904-fruit-into-baskets](https://github.com/samayine/Leetcode/tree/master/0904-fruit-into-baskets) |
@@ -656,6 +657,7 @@ leetcode-problem-solving
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/samayine/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0766-toeplitz-matrix](https://github.com/samayine/Leetcode/tree/master/0766-toeplitz-matrix) |
+| [0835-image-overlap](https://github.com/samayine/Leetcode/tree/master/0835-image-overlap) |
 | [0867-transpose-matrix](https://github.com/samayine/Leetcode/tree/master/0867-transpose-matrix) |
 | [0999-available-captures-for-rook](https://github.com/samayine/Leetcode/tree/master/0999-available-captures-for-rook) |
 | [1030-matrix-cells-in-distance-order](https://github.com/samayine/Leetcode/tree/master/1030-matrix-cells-in-distance-order) |
