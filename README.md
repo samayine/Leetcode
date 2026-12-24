@@ -189,6 +189,7 @@ leetcode-problem-solving
 | [0189-rotate-array](https://github.com/samayine/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/samayine/Leetcode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/samayine/Leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/samayine/Leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/samayine/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/samayine/Leetcode/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/samayine/Leetcode/tree/master/0343-integer-break) |
@@ -791,4 +792,8 @@ leetcode-problem-solving
 |  |
 | ------- |
 | [2305-fair-distribution-of-cookies](https://github.com/samayine/Leetcode/tree/master/2305-fair-distribution-of-cookies) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/samayine/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
